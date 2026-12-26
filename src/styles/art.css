@@ -1,0 +1,71 @@
+/* The leak map, laid over a picture of the thing itself. */
+.seam-hot,
+.seam-shut,
+.ray {
+  fill: none;
+  stroke-linecap: round;
+}
+
+.seam-hot {
+  stroke: var(--red);
+  stroke-width: 3.6;
+}
+.seam-shut {
+  stroke: var(--white);
+  stroke-width: 1.1;
+  stroke-linecap: butt;
+}
+.seam-hot,
+.seam-shut {
+  transition: opacity 200ms;
+}
+
+.ray {
+  stroke: var(--red);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+  transition:
+    transform 460ms var(--ease-out),
+    opacity 200ms;
+}
+
+/* On the home page the rays wait for the phone to come past. */
+.spray .seam-hot,
+.spray .seam-shut,
+.spray .ray {
+  opacity: 0;
+}
+.spray .ray {
+  transform: scale(0);
+}
+.spray .on .seam-hot,
+.spray .on .ray {
+  opacity: 1;
+}
+.spray .on .seam-shut {
+  opacity: 0.6;
+}
+.spray .on .ray {
+  transform: scale(var(--long));
+}
+
+.phone-lit {
+  fill: var(--red);
+}
+.phone-bar {
+  fill: var(--white);
+}
+
+.marker circle {
+  fill: var(--white);
+}
+.marker text {
+  fill: var(--navy);
+  font: 700 15px/1 var(--text);
+}
+
+.blue-fill {
+  fill: var(--red);
+  stroke: var(--white);
+  stroke-width: 3;
+}

@@ -1,0 +1,55 @@
+*, *::before, *::after { transition: none !important; animation: none !important; }
+html, body { margin: 0; background: #000; overflow: hidden; }
+#film { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--blue); color: var(--white); font: 400 40px/1.35 var(--text); }
+.scene { position: absolute; inset: 0; overflow: hidden; }
+.fill { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.whole { position: absolute; inset: 0; width: 100%; height: 100%; }
+.moving { position: absolute; mask-image: linear-gradient(90deg, transparent, #000 3%, #000 95.5%, transparent), linear-gradient(transparent, #000 4%, #000 92%, transparent); mask-composite: intersect; }
+.caption { position: absolute; z-index: 5; margin: 0; font: 580 44px/1.3 var(--text); text-wrap: balance; text-shadow: 0 2px 26px rgb(4 26 73 / 0.55); }
+.caption span { display: inline-block; white-space: pre; }
+.caption.plate { margin: 0 0 -18px -26px; padding: 18px 26px; border-radius: 9px; background: rgb(4 26 73 / 0.74); text-shadow: none; }
+.first-leak { position: absolute; z-index: 3; left: 110px; top: 196px; width: 1060px; padding: 44px 52px 50px; border-radius: 14px; background: #0f3f94; box-shadow: 0 40px 100px rgb(3 14 44 / 0.6), inset 0 0 0 2px rgb(143 176 234 / 0.3); transform-origin: 100% 45%; }
+.first-leak > b { position: absolute; left: 52px; top: 46px; font: 640 84px/1 var(--display); }
+.first-leak h2 { margin: 0 0 24px 86px; white-space: nowrap; font: 640 70px/1.06 var(--display); letter-spacing: -0.024em; }
+.first-leak p { margin: 16px 0 0 86px; font: 500 42px/1.3 var(--text); }
+.first-leak .how-wide { display: flex; align-items: center; gap: 22px; font-weight: 680; }
+.first-leak i { width: 66px; height: 34px; border-radius: 4px; background: var(--red); }
+.axes text { fill: var(--white); font: 540 31px/1 var(--text); }
+.axes .ours { font-weight: 700; }
+.simulated { position: absolute; z-index: 6; right: 110px; top: 92px; margin: 0; padding: 14px 28px; border-radius: 8px; background: var(--white); color: var(--navy); font: 680 40px/1.2 var(--text); }
+.nothing { position: absolute; left: 110px; margin: 0; font: 640 106px/1.1 var(--display); letter-spacing: -0.024em; white-space: nowrap; }
+.shade { position: absolute; inset: auto 0 0; height: 430px; background: linear-gradient(rgb(4 26 73 / 0), rgb(4 26 73 / 0.1) 18%, rgb(4 26 73 / 0.4) 48%, rgb(4 26 73 / 0.86)); }
+.flash { position: absolute; inset: 0; background: #fff; pointer-events: none; }
+.wordmark { position: absolute; margin: 0; font: 400 560px/1 'Yellowtail', cursive; transform-origin: 40% 55%; text-shadow: 0 18px 60px rgb(3 14 44 / 0.35); }
+.handset { position: absolute; z-index: 2; padding: 14px; border-radius: 64px; background: #050a18; box-shadow: -30px 60px 110px rgb(3 14 44 / 0.65), inset 0 0 0 2px rgb(143 176 234 / 0.35); transform-origin: 50% 60%; }
+.handset > div { position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: 51px; background: var(--blue); }
+.handset img { position: absolute; left: 0; top: 0; }
+.tube { overflow: hidden; border-radius: 9% / 8%; }
+.tube::after { content: ''; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(118deg, rgb(190 214 255 / 0.2), rgb(190 214 255 / 0.07) 24%, rgb(190 214 255 / 0) 25%); box-shadow: inset 0 0 70px 14px rgb(1 6 20 / 0.85); }
+.dial { position: absolute; width: 296px; }
+.dial svg { display: block; width: 100%; filter: drop-shadow(0 14px 24px rgb(3 14 44 / 0.45)); }
+.dial p { margin: 14px 0 0; font: 580 25px/1.25 var(--text); }
+.reading { position: absolute; margin: 0; font: 640 66px/1.1 var(--display); letter-spacing: -0.02em; }
+.lit { position: absolute; inset: 0; mask-image: linear-gradient(90deg, transparent, #000 11%, #000 89%, transparent); }
+.deep { position: absolute; left: 50%; translate: -50% 0; padding: 4px 13px; border-radius: 5px; background: rgb(4 26 73 / 0.76); font: 640 30px/1.3 var(--text); white-space: nowrap; }
+.slab { position: absolute; background: linear-gradient(90deg, #dfe6ee, #f8fafc 30%, #c9d4e2); }
+.tank-phone { position: absolute; }
+.sings { position: absolute; right: 150px; top: 120px; margin: 0; padding: 20px 34px; border-radius: 9px; background: var(--white); color: var(--navy); font: 640 58px/1.1 var(--display); letter-spacing: -0.02em; }
+.legend { position: absolute; left: 240px; top: 120px; display: grid; gap: 12px; font: 560 34px/1.3 var(--text); }
+.legend span { display: flex; align-items: center; gap: 20px; }
+.legend i { width: 60px; height: 13px; border-radius: 7px; background: var(--red); }
+.legend b { width: 28px; height: 28px; margin: 0 16px; border-radius: 50%; background: var(--white); }
+.veil { position: absolute; inset: 0; background: linear-gradient(rgb(4 26 73 / 0.72), rgb(4 26 73 / 0.2) 46%, rgb(4 26 73 / 0.8)); }
+.veil.flat { background: var(--navy); }
+.count { position: absolute; margin: 0; font: 660 230px/0.95 var(--display); letter-spacing: -0.045em; transform-origin: 0 50%; }
+.count small { display: block; margin-top: 44px; font: 580 42px/1.3 var(--text); letter-spacing: 0; }
+.count.huge { font-size: 470px; }
+.count.huge.short { font-size: 400px; }
+.count.huge small { max-width: 1150px; margin-top: 40px; font-size: 50px; }
+.tally { position: absolute; z-index: 5; right: 110px; bottom: 74px; margin: 0; font: 640 58px/1.1 var(--display); }
+.left-shade { position: absolute; inset: 0 48% 0 0; background: linear-gradient(90deg, rgb(6 36 95 / 0.55), rgb(6 36 95 / 0.32) 55%, rgb(6 36 95 / 0)); }
+.ask { position: absolute; left: 110px; top: 330px; max-width: 900px; margin: 0; font: 640 138px/1.02 var(--display); letter-spacing: -0.024em; text-wrap: balance; }
+.card { position: absolute; left: 110px; top: 300px; }
+.card .wordmark { position: static; font-size: 400px; line-height: 0.9; }
+.card p:last-child { margin: 30px 0 0 14px; font: 600 56px/1.2 var(--text); }
+.black { position: absolute; inset: 0; background: #000; }

@@ -1,0 +1,13 @@
+{
+  "name": "Hiss: find leaks with sound",
+  "short_name": "Hiss",
+  "description": "Finds gaps round fridges, doors and windows with two phones and sound.",
+  "start_url": "./#/",
+  "display": "standalone",
+  "background_color": "#0f3f94",
+  "theme_color": "#0f3f94",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

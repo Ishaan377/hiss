@@ -1,0 +1,84 @@
+{
+  "simulated": true,
+  "learnedFrom": 16000,
+  "doors": 1200,
+  "gaps": [
+    {
+      "label": "under 1 mm",
+      "gaps": 1087,
+      "found": 934,
+      "percent": 85,
+      "before": 57
+    },
+    {
+      "label": "1 to 2 mm",
+      "gaps": 667,
+      "found": 663,
+      "percent": 99,
+      "before": 96
+    },
+    {
+      "label": "over 2 mm",
+      "gaps": 876,
+      "found": 873,
+      "percent": 99,
+      "before": 99
+    }
+  ],
+  "inventedLeaks": 12,
+  "inventedBefore": 92,
+  "sealedDoors": 194,
+  "sealedDoorsWithInventedLeak": 2,
+  "sealedWrongBefore": 7,
+  "typicalOffsetCm": 2,
+  "worstFirst": 87,
+  "widthWithin": 1.3,
+  "widthWithin90": 2,
+  "airWithin": 1.5,
+  "airWithin90": 3.3,
+  "harsh": {
+    "doors": 500,
+    "gaps": [
+      {
+        "label": "under 1 mm",
+        "gaps": 466,
+        "found": 233,
+        "percent": 50,
+        "before": 21
+      },
+      {
+        "label": "1 to 2 mm",
+        "gaps": 287,
+        "found": 265,
+        "percent": 92,
+        "before": 74
+      },
+      {
+        "label": "over 2 mm",
+        "gaps": 377,
+        "found": 365,
+        "percent": 96,
+        "before": 92
+      }
+    ],
+    "inventedLeaks": 21,
+    "inventedBefore": 34,
+    "sealedDoors": 71,
+    "sealedDoorsWithInventedLeak": 1,
+    "sealedWrongBefore": 3,
+    "typicalOffsetCm": 4.3,
+    "worstFirst": 87,
+    "widthWithin": 2,
+    "widthWithin90": 4.3,
+    "airWithin": 4.5,
+    "airWithin90": 29.4
+  },
+  "sound": {
+    "scans": 60,
+    "thin": 63,
+    "thinFound": 48,
+    "thinBefore": 29,
+    "wider": 77,
+    "widerFound": 75
+  }
+}

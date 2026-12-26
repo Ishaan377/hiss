@@ -1,0 +1,19 @@
+[
+  {"id": "fridge", "at": 1.0, "say": "Put your phone in the fridge."},
+  {"id": "shut", "at": 4.0, "say": "Now shut the door.", "show": "Now shut the door."},
+  {"id": "quiet", "at": 7.3, "say": "Quiet, isn't it?", "show": "Quiet, isn’t it?"},
+  {"id": "round", "at": 10.2, "say": "But run another phone round the edge, and...", "show": "But run another phone round the edge, and…"},
+  {"id": "there", "at": 16.25, "say": "There! Sound gets out. And so does the cold."},
+  {"id": "name", "at": 21.6, "say": "This is Hiss. It finds the gaps round your fridge, your doors and your windows, with two phones and a bit of sound."},
+  {"id": "map", "at": 29.0, "say": "Slide once round the edge, and you get a map. The worst leak comes first, with how wide it is, and what to do about it."},
+  {"id": "telly", "at": 36.7, "say": "You can even leave the telly on."},
+  {"id": "cancels", "at": 40.4, "say": "The hiss is ninety six thin notes, with silence in between. Noise fills both, so it cancels out.", "show": "The hiss is 96 thin notes, with silence in between. Noise fills both, so it cancels out."},
+  {"id": "note", "at": 46.7, "say": "Now, here's the lovely part. Every gap sings its own note. Deep ones sing low, and shallow ones sing high.", "show": "Now, here’s the lovely part. Every gap sings its own note. Deep ones sing low, and shallow ones sing high."},
+  {"id": "physics", "at": 58.4, "say": "We needed thousands of leaky doors. So we built the physics, checked it against real laboratories, and made our own."},
+  {"id": "learn", "at": 68.0, "say": "Sixteen thousand simulated scans later, a tiny neural network had learned to listen.", "show": "16,000 simulated scans later, a tiny neural network had learned to listen."},
+  {"id": "exam", "at": 74.35, "say": "Then came the exam: twelve hundred new simulations. It found ninety nine percent of the gaps a millimetre or wider.", "show": "Then came the exam: 1,200 new simulations. It found 99% of the gaps a millimetre or wider."},
+  {"id": "foam", "at": 84.9, "say": "So press in some foam, go round again, and hear the difference."},
+  {"id": "alive", "at": 92.5, "say": "Some gaps are there to keep you alive. Hiss reminds you which ones to leave alone."},
+  {"id": "install", "at": 98.7, "say": "There's nothing to install. So, go on.", "show": "There’s nothing to install. So, go on."},
+  {"id": "goon", "at": 101.9, "say": "Put your phone in the fridge."}
+]
